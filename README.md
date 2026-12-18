@@ -17,7 +17,7 @@ This repository contains source code, build tools, interface assets and document
 
 ### Install or upgrade
 
-1. If you already use Home Finances, MyMoney or Harbour, save a password-protected backup of each important instance. Close the old application and keep the original data folder and Windows profile.
+1. If you already use MS Money, save a backup. Close the old application and keep the original data folder and Windows profile.
 2. Extract the **Windows application ZIP** into a new folder. Open **Home Finances.exe** inside the extracted folder. Keep the executable, runtime files and `resources` together. If you downloaded the GitHub source ZIP, [build the application](#build-from-source) first.
 3. Choose a private local data folder outside your source folder, installation folder and cloud sync folders. Choose **New instance** for a blank ledger. You can also restore an existing backup or import Microsoft Money during setup.
 4. Select the instance name beneath **Home Finances** to switch or create instances. Each instance has its own institutions, accounts, categories, payee defaults and recurring payments.
