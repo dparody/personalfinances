@@ -1,0 +1,25 @@
+{
+  "name": "home-finances",
+  "productName": "Home Finances",
+  "version": "2.0.1",
+  "private": true,
+  "description": "Local Windows personal finance registers, reconciliation and reports",
+  "type": "module",
+  "main": "app/main.cjs",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/core.test.js",
+    "setup:reader": "node scripts/build.mjs reader",
+    "build:win": "node scripts/build.mjs windows"
+  },
+  "devDependencies": {
+    "@electron-internal/extract-zip": "1.0.11",
+    "@electron/asar": "4.3.4",
+    "@resvg/resvg-js": "2.6.2",
+    "electron": "45.8.2",
+    "pe-library": "2.0.3",
+    "png-to-ico": "3.0.2",
+    "resedit": "3.1.1"
+  }
+}
